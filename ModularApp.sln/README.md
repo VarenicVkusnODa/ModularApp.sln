@@ -13,4 +13,4 @@
 
 Модули собираются отдельными DLL и копируются в `Shell/bin/Debug/net8.0-windows/Modules`. Shell обнаруживает сборки `*.Module.dll` при старте и регистрирует их пункты навигации. Для сборки через CLI из папки решения: `dotnet build ModularApp.sln`. Для запуска: `dotnet run --project src/Shell/Shell.csproj`.
 
-Демо экран входа: admin / admin. Это демонстрационная пара, не использовать в реальной системе.
+Демо экран входа: admin / admin. Это демонстрационная пара.
